@@ -38,36 +38,38 @@
         <div class="col-12 col-md-8 col-lg-6">
             <form action="#" method="post">
                 <div class="mb-3">
-                    <label for="emprunteur">Nom de l'emprunteur</label>
-                    <input type="text" id="emprunteur" name="nom_emprunteur" required>
+                    <label for="emprunteur" class="form-label">Nom de l'emprunteur</label>
+                    <input type="text" id="emprunteur" name="nom_emprunteur" class="form-control">
                 </div>
                 <div class="mb-3">
-                    <label for="email">E-mail</label>
-                    <input type="email" id="email" name="email" required>
+                    <label for="email" class="form-label">E-mail</label>
+                    <input type="email" id="email" name="email" class="form-control" required>
                 </div>
                 <div class="mb-3">
-                    <label for="equipement">Équipement</label>
-                    <select id="equipement" name="equipement">
+                    <label for="equipement" class="form-label">Équipement</label>
+                    <select id="equipement" name="equipement" class="form-select">
                         <option value="VP-001">Vidéoprojecteur</option>
                         <option value="VP-002">Télécommande</option>
                         <option value="VP-003">Ecran</option>
                         <option value="VP-004">Unité centrale</option>
                     </select>
                 </div>
-                <div class="mb-3">
-                    <label for="date_sortie">Date de sortie</label>
-                    <input type="date" id="date_sortie" name="date_sortie" required>
+                <div class="row mb-3">
+                    <div class="col">
+                        <label for="date_sortie" class="form-label">Date de sortie</label>
+                        <input type="date" id="date_sortie" name="date_sortie" class="form-control" required>
+                    </div>
+                    <div class="col">
+                        <label for="date_retour" class="form-label">Retour prévu</label>
+                        <input type="date" id="date_retour" name="date_retour" class="form-control" required>
+                    </div>
                 </div>
                 <div class="mb-3">
-                    <label for="date_retour">Retour prévu</label>
-                    <input type="date" id="date_retour" name="date_retour" required>
-                </div>
-                <div class="mb-3">
-                    <label for="remarques">Remarques</label>
-                    <textarea id="remarques" name="remarques" rows="3"></textarea>
+                    <label for="remarques" class="form-label">Remarques</label>
+                    <textarea id="remarques" name="remarques" class="form-control" rows="3"></textarea>
                 </div>
                 <div class="d-grid">
-                    <button type="submit">Enregistrer le prêt</button>
+                    <button type="submit" class="btn btn-primary mb-3">Enregistrer le prêt</button>
                 </div>
             
             </form>
@@ -76,7 +78,7 @@
     
   </main>
 
-  <footer>
+  <footer class="container py-4">
     <p>© 2026 ITUniversity</p>
   </footer>
 </body>
