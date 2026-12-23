@@ -35,6 +35,8 @@ Une ligne par étape, remplie pendant le travail.
 | 2:33 | 1 | La page HTML de la liste de pret: rempli 11 trous, recherche sur les parties non comprises, ajouts des 3 autres équipements, teste de site de vérification | Le site de validation est inaccessible | |
 | 03:07 | 2 | Mise en place de la page HTML du formulaire d'enregistrement de pret, remplissage des 4 trous, ajout des autres equipements dans le select, test de focus passé; teste de validation passé | | |
 | 03:16 | 3 | Style pour la navigation. Centrer le contenu dans un conteneur. Ligne raye, survol et statut en pastille pour les elements du tabeau. Largeur des champs du formulaire avec le style bootstrap, les deux dates cote a cote. Le bouton principal Enregistrer le pret. Centrer le pied de page | J-ai pas pu trouver la gestion d'alignement dans la documentation de bootstrap | Demande d'aide a l'IA |
+| 08:15 | 4 | captures d'ecran de teste de reponsivite, ajout des captures d'ecran dans le dossier des captures d'ecran | je n'ai remarqué aucun debordement du tableau dans la version mobile|  |
+| 08:30 | 5 | création du socle de la page detail avec ajout de style boootstrap; bonne redirection des boutons depuis la liste | je n'ai pas trouvé d'icone pour le retour à la liste|  |
 
 ### Questions posées par le TP
 
@@ -48,13 +50,11 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : a 360 et 768 px elle se replit et apres teste elle se replit a partir de 991px. la classe navbar-expand-lg commande ce seuil.
 
 ---
 
 ## 3. Journal IA
-
-Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » et passez à la section suivante.
 
 ### Échange n° 1
 
@@ -63,7 +63,7 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 - **Prompt envoyé** :  je veux centrer le contenus de page en utilisant bootstrap avec des marges verticale coherent
 - **Réponse retenue** (résumé) : 
 - **Réponse rejetée ou modifiée**, avec la raison :
-- **Vérification effectuée**  : j'qi fait un test dans le navigateur
+- **Vérification effectuée**  : j'ai fait un test dans le navigateur
 - **Apprentissage** (une phrase, avec vos mots) : pour la marge on stylise le div principal ie <main> et pour centrer on centre 1 par un les elements: titre et le div du formulaire
 
 ### Échange n° 2
@@ -76,7 +76,35 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 - **Vérification effectuée** : Teste dans le navigateur
 - **Apprentissage** : 
 
+### Échange n° 3
 
+- **Partie / niveau** : partie 4/ niveau 2
+- **Essai seul avant le prompt** : 10 minutes
+- **Prompt envoyé** : col-12 col-md-8 col-lg-6 que fait cette classe?
+- **Réponse retenue** : elle definit la taille du contenu  pour les differents taille d'écran
+- **Réponse rejetée ou modifiée** :
+- **Vérification effectuée** : Teste dans le navigateur
+- **Apprentissage** : j'ai eu une notion sur le breakpoints et lq correspondance avec les classes sm; md; lg; xl; xxl
+
+### Échange n° 4
+
+- **Partie / niveau** : partie 4/ niveau 2
+- **Essai seul avant le prompt** : 10 minutes
+- **Prompt envoyé** : comment je fais pour changer la taille d'un bouton de bootstrap
+- **Réponse retenue** : btn-sm, btn-lg pour la taille en générale. pour la largeur (ex: w-25 pour 25% du parent); d-grid pour occuper toute la largeur
+- **Réponse rejetée ou modifiée** :
+- **Vérification effectuée** : Teste dans le navigateur
+- **Apprentissage** : les classes dans bootstrqp sont assez co,prehensive ex: w pour width; mt: margin-top; p-3 padding tout autour avec 3 px; px et py dépendqnt de la dimension:
+
+### Échange n° 5
+
+- **Partie / niveau** : partie 4/ niveau 2
+- **Essai seul avant le prompt** : 10 minutes
+- **Prompt envoyé** : comment je fais pour changer la couleur d'un bouton de bootstrap
+- **Réponse retenue** : il y a les couleurs par défaut et si la couleur que vous voulez n'y est pas il faut créer une classe perso avec CSS; et on utilise outline pour juste colorer la bordure du bouton 
+- **Réponse rejetée ou modifiée** :
+- **Vérification effectuée** : Teste dans le navigateur
+- **Apprentissage** : revue de la définition d'une classe dans CSS
 ---
 
 ## 4. Erreurs et corrections
@@ -89,19 +117,14 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ## 5. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :
-- **Démarche suivie** :
-- **Résultat** (captures dans `journal/seance-01/captures/`) :
-- **Limites constatées** :
+- **Défi choisi** (A, B, C ou D) : A
+- **Démarche suivie** : on verifie le theme actuel de la page et on change au clic du bouton. Pour se souvenir du theme apres rechargement on le stock dans localStorage. on modifie le texte du bouton en fonction du theme actuel
+- **Résultat** (captures dans `journal/seance-01/captures/`) : quand on clique sur le bouton le theme de la page changeet le texte dans le bouton aussi est modifie
+- **Limites constatées** : il y a des couleurs non lisible au switch vers le theme sombre
 
-Pour le défi C (Tailwind), complétez la comparaison :
-
-| Critère | Bootstrap | Tailwind |
+| Critère | Theme sombre | Theme claire |
 |---|---|---|
-| Nombre de classes sur la page liste | | |
-| Lisibilité du HTML | | |
-| Rapidité pour obtenir un premier résultat | | |
-| Liberté de personnalisation | | |
+| Lisibilité du HTML | pas tres bon | tres lisble |
 
 ---
 
@@ -125,7 +148,7 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 **5. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
-> 
+> style.css le remporte car elle est déclarer après bootstrap; si j'échange leur place bootstrap le remportera
 
 **6. Intérêt et coût d'un framework CSS**
 
@@ -135,11 +158,11 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 ## 7. Bilan
 
-- **Une notion maintenant claire** : notion de viewport, la creation d'un navbar.
-- **Une notion encore floue** : la notion de charset, les classes mb-3: je ne comprends pas son utilisation, la notion de responsivite depend-elle des conditions ou il y a des classes qui s'en occupent?
+- **Une notion maintenant claire** : notion de viewport, notion des grid de bootstrap, condition de collapse avec utilisation de id.
+- **Une notion encore floue** : la notion de charset
 - **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) : formulaire.html, 38
 - **Part du travail assistée par l'IA** (estimation en %) : 10%
-- **Question à poser en début de séance 2** : comment on va eviter toutes les repetitions dans le code
+- **Question à poser en début de séance 2** : comment on va éviter toutes les répétitions dans le code
 
 ### Niveau perçu après la séance
 
