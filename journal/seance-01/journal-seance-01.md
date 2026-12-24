@@ -5,10 +5,10 @@
 | **Numéro ETU** | ETU003133 |
 | **Nom et prénom** | RAHANTAMALALA Elyance |
 | **Date** | 22/12/2026 |
-| **Durée réelle** | |
+| **Durée réelle** | 7 heures |
 | **Dépôt public** | https://github.com/Elyance/pret-materiel.git |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** | |
+| **Dernier commit** | 24/12/2026 à 4h50 |
 
 ---
 
